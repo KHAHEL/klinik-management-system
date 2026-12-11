@@ -23,7 +23,7 @@ Aplikasi web manajemen klinik dan pendaftaran poli berbasis **Java Spring Boot**
 
 ### Prasyarat
 
-- JDK
+- JDK 17
 - MySQL 8.x
 - Git
 
