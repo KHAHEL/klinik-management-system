@@ -7,22 +7,30 @@ Aplikasi web manajemen klinik dan pendaftaran poli berbasis **Java Spring Boot**
 - Autentikasi pengguna dan **role-based access control** (Admin, Dokter, Perawat, Pasien)
 - Pendaftaran pasien dan penjadwalan janji temu (appointment)
 - Manajemen antrean secara real-time di beberapa poli/departemen medis
+- [ISI: fitur lain, misalnya manajemen data dokter, jadwal praktik, rekam kunjungan]
 - Validasi data pada form input
 
 ## Teknologi
 
 | Komponen | Teknologi |
 |---|---|
-| Bahasa | Java |
+| Bahasa | Java [ISI: versi, mis. 17] |
 | Framework | Spring Boot, Spring MVC, Spring Data JPA |
 | Template Engine | Thymeleaf |
 | Database | MySQL |
 | Build Tool | Maven (Maven Wrapper) |
 
+## Tampilan Aplikasi
+
+[ISI: tambahkan 3-4 screenshot, misalnya login, dashboard per role, form pendaftaran, halaman antrean]
+
+![Login](docs/screenshots/login.png)
+![Dashboard](docs/screenshots/dashboard.png)
+
 ## Cara Menjalankan
 
 ### Prasyarat
-- JDK 17
+- JDK [ISI: versi]
 - MySQL 8.x
 - Git
 
@@ -57,6 +65,15 @@ Aplikasi web manajemen klinik dan pendaftaran poli berbasis **Java Spring Boot**
 
 5. Buka `http://localhost:8080`
 
+## Akun Demo
+
+| Role | Username | Password |
+|---|---|---|
+| Admin | [ISI] | [ISI] |
+| Dokter | [ISI] | [ISI] |
+| Perawat | [ISI] | [ISI] |
+| Pasien | [ISI] | [ISI] |
+
 ## Struktur Proyek
 
 ```
@@ -67,3 +84,20 @@ src/main/resources/
 database/klinik.sql   # Skema dan data awal
 docs/                 # Diagram dan dokumentasi pengujian
 ```
+
+## Dokumentasi
+
+- Use Case, Activity, dan Sequence Diagram: [`docs/diagrams`](docs/diagrams)
+- Test case dan bug report: [`docs/testing`](docs/testing)
+
+## Pengujian
+
+[ISI: ringkas pendekatan pengujian, mis. skenario login per role, hak akses antar role, validasi form pendaftaran, alur antrean. Tautkan ke file test case.]
+
+## Pengembang
+
+Proyek tim, Universitas Tarumanagara, Program Studi Sistem Informasi.
+Kontribusi saya: [ISI: bagian yang Anda kerjakan]
+
+- GitHub: [KHAHEL](https://github.com/KHAHEL)
+- LinkedIn: [mickael-ravelino](https://linkedin.com/in/mickael-ravelino)
